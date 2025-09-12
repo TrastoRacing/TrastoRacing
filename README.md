@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @TrastoRacing
+- 👋 Hi, I’m @TrastoTech
 - 👀 I’m interested in ... IT, selfhost and all tech related
 - 🌱 I’m currently learning ... how to selfhost everything
 
